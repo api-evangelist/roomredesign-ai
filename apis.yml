@@ -1,0 +1,31 @@
+aid: roomredesign-ai
+name: roomredesign.ai
+description: 'roomredesign.ai is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/roomredesign-ai/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-23'
+modified: '2026-12-23'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://roomredesign.ai
+- type: Documentation
+  url: https://roomredesign.ai/llms.txt
+x-submission-notes: 'OWNER SUBMISSION. Room Redesign From One Photo, Keeping What You Own. AI room redesign
+  from a photo of your own room: keep the furniture you own, pick from 18 styles, change one thing at
+  a time. Walls and windows checked. Switch language Get Started AI room redesign Upload a photo of a
+  room you live in, tap the piece'
+x-submission-probe: 2026-12-23 root 200 135125 0 -> roomredesign.ai/; invented path 404; /openapi.json
+  404; /llms.txt 200
